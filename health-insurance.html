@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Health Insurance | VLN Insurance</title>
+
+<meta name="description"
+content="Understand health insurance, benefits, coverage, claims and family protection in simple English and Kannada with VLN Insurance.">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* HEALTH INSURANCE PAGE */
+
+.health-page {
+    padding: 40px 7%;
+    overflow: hidden;
+}
+
+.health-hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 45px;
+    border-radius: 25px;
+    background: linear-gradient(
+        135deg, #6638d5, #25b9d5
+    );
+    color: white;
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.health-hero-content {
+    max-width: 600px;
+}
+
+.health-hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.health-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.health-hero img {
+    width: 40%;
+    max-width: 360px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.health-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: white;
+    color: #6638d5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.health-section {
+    padding: 55px 0;
+}
+
+.health-section h2 {
+    color: #6638d5;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.health-section > p {
+    text-align: center;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+.health-grid {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.health-card {
+    padding: 25px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,.09);
+    transition: .35s ease;
+    border: 1px solid #eee;
+}
+
+.health-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 16px 30px rgba(102,56,213,.18);
+}
+
+.health-card h3 {
+    color: #6638d5;
+    margin-bottom: 12px;
+}
+
+.health-card p {
+    line-height: 1.8;
+    color: #555;
+}
+
+.kannada {
+    color: #555;
+    line-height: 1.9;
+    margin-top: 10px;
+}
+
+.health-example {
+    padding: 30px;
+    background: #f1f5ff;
+    border-radius: 20px;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+.health-faq {
+    max-width: 900px;
+    margin: 15px auto;
+}
+
+.health-faq details {
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    background: #f5f3ff;
+}
+
+.health-faq summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #6638d5;
+}
+
+.health-faq p {
+    line-height: 1.8;
+}
+
+.health-contact {
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg, #6638d5, #f04f9b
+    );
+    color: white;
+}
+
+.health-contact h2 {
+    color: white;
+}
+
+.health-contact a {
+    color: white;
+    font-weight: bold;
+}
+
+.health-disclaimer {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+@media(max-width: 700px) {
+
+    .health-page {
+        padding: 20px 5%;
+    }
+
+    .health-hero {
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .health-hero img {
+        width: 100%;
+    }
+
+    .health-section {
+        padding: 35px 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">
+        <img src="logo.jpeg"
+        alt="VLN Insurance Logo">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<main class="health-page">
+
+<!-- HERO SECTION -->
+
+<section class="health-hero">
+
+    <div class="health-hero-content">
+
+        <h1>Health Insurance</h1>
+
+        <p>
+        Your Health. Your Family.
+        Your Financial Protection.
+        </p>
+
+        <p>
+        Understand health insurance in simple
+        English and Kannada.
+        </p>
+
+        <a href="#health-enquiry"
+        class="health-btn">
+        Explore Health Insurance →
+        </a>
+
+    </div>
+
+    <img src="health-family.jpeg"
+    alt="Indian family health protection">
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="health-section">
+
+<h2>What Is Health Insurance?</h2>
+
+<p>
+Health insurance is a financial protection
+plan that helps you pay eligible medical
+expenses when you become sick, injured
+or need hospital treatment.
+</p>
+
+<p class="kannada">
+ಆರೋಗ್ಯ ವಿಮೆ ಎಂದರೆ ಅನಾರೋಗ್ಯ ಅಥವಾ
+ಅಪಘಾತದ ಸಂದರ್ಭದಲ್ಲಿ ಆಸ್ಪತ್ರೆಯ ಅರ್ಹ
+ವೈದ್ಯಕೀಯ ವೆಚ್ಚಗಳನ್ನು ಭರಿಸಲು ಸಹಾಯ
+ಮಾಡುವ ಆರ್ಥಿಕ ರಕ್ಷಣೆಯಾಗಿದೆ.
+</p>
+
+</section>
+
+
+<!-- IMPORTANCE -->
+
+<section class="health-section">
+
+<h2>Why Do You Need Health Insurance?</h2>
+
+<div class="health-grid">
+
+<div class="health-card">
+<h3>💰 Financial Protection</h3>
+<p>Helps reduce the burden of unexpected
+medical expenses.</p>
+<p class="kannada">
+ಅನಿರೀಕ್ಷಿತ ಆಸ್ಪತ್ರೆ ವೆಚ್ಚದ ಹೊರೆಯನ್ನು
+ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>👨‍👩‍👧 Family Protection</h3>
+<p>Provides eligible medical coverage
+for insured family members.</p>
+<p class="kannada">
+ಕುಟುಂಬದ ಸದಸ್ಯರಿಗೆ ವೈದ್ಯಕೀಯ
+ಆರ್ಥಿಕ ರಕ್ಷಣೆ ಒದಗಿಸುತ್ತದೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>🏥 Cashless Treatment</h3>
+<p>Eligible expenses can be settled
+directly with network hospitals.</p>
+<p class="kannada">
+ನೆಟ್‌ವರ್ಕ್ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಅರ್ಹ
+ವೆಚ್ಚಗಳಿಗೆ ಕ್ಯಾಶ್‌ಲೆಸ್ ಸೌಲಭ್ಯ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>❤️ Peace of Mind</h3>
+<p>Helps you focus on recovery
+instead of worrying about bills.</p>
+<p class="kannada">
+ಆಸ್ಪತ್ರೆ ವೆಚ್ಚದ ಚಿಂತೆಯನ್ನು
+ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- TYPES -->
+
+<section class="health-section">
+
+<h2>Types of Health Insurance</h2>
+
+<div class="health-grid">
+
+<div class="health-card">
+<h3>Individual Health Insurance</h3>
+<p>Coverage designed for one person.</p>
+<p class="kannada">
+ಒಬ್ಬ ವ್ಯಕ್ತಿಗೆ ಆರೋಗ್ಯ ವಿಮೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Family Floater Insurance</h3>
+<p>One shared sum insured for covered
+family members.</p>
+<p class="kannada">
+ಕುಟುಂಬದ ಸದಸ್ಯರಿಗೆ ಹಂಚಿಕೆಯ
+ವಿಮಾ ಮೊತ್ತ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Senior Citizen Insurance</h3>
+<p>Health insurance plans designed
+for older people.</p>
+<p class="kannada">
+ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಆರೋಗ್ಯ ವಿಮೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Critical Illness Insurance</h3>
+<p>Specified benefit for covered
+critical illnesses.</p>
+<p class="kannada">
+ನಿರ್ದಿಷ್ಟ ಗಂಭೀರ ಕಾಯಿಲೆಗಳಿಗೆ
+ವಿಶೇಷ ವಿಮಾ ಸೌಲಭ್ಯ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Group Health Insurance</h3>
+<p>Health coverage provided to
+eligible employees.</p>
+<p class="kannada">
+ಉದ್ಯೋಗಿಗಳಿಗೆ ಗುಂಪು ಆರೋಗ್ಯ ವಿಮೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Top-up Insurance</h3>
+<p>Additional financial protection
+after a specified deductible.</p>
+<p class="kannada">
+ನಿಗದಿತ ಡಿಡಕ್ಟಿಬಲ್ ನಂತರ ಹೆಚ್ಚುವರಿ
+ವಿಮಾ ರಕ್ಷಣೆ.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- COVERAGE -->
+
+<section class="health-section">
+
+<h2>What Does Health Insurance Cover?</h2>
+
+<div class="health-grid">
+
+<div class="health-card">
+<h3>🏥 Hospitalisation</h3>
+<p>Eligible expenses during
+hospital admission.</p>
+</div>
+
+<div class="health-card">
+<h3>🚑 Ambulance</h3>
+<p>Eligible emergency ambulance expenses.</p>
+</div>
+
+<div class="health-card">
+<h3>💊 Medicines</h3>
+<p>Covered medicines and treatment
+expenses as per policy.</p>
+</div>
+
+<div class="health-card">
+<h3>🩺 Day-care Procedures</h3>
+<p>Specified treatments that do not
+require 24-hour admission.</p>
+</div>
+
+<div class="health-card">
+<h3>📋 Pre & Post Hospitalisation</h3>
+<p>Eligible medical expenses before
+and after hospitalisation.</p>
+</div>
+
+<div class="health-card">
+<h3>❤️ ICU & Surgery</h3>
+<p>Eligible intensive care and
+surgical treatment expenses.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- REAL LIFE EXAMPLE -->
+
+<section class="health-section">
+
+<h2>Real-Life Example</h2>
+
+<p>
+How can health insurance protect
+your savings?
+</p>
+
+<div class="health-example">
+
+<h3>Meet Ramesh 👨</h3>
+
+<p>
+Ramesh has a health insurance policy
+with a sum insured of ₹5,00,000.
+</p>
+
+<p>
+One day, he is admitted to a hospital.
+His eligible hospital expenses are
+₹2,00,000.
+</p>
+
+<h3>Without Health Insurance</h3>
+
+<p>Hospital bill: ₹2,00,000</p>
+<p>Paid from personal savings: ₹2,00,000</p>
+
+<h3>With Health Insurance</h3>
+
+<p>Hospital bill: ₹2,00,000</p>
+<p>Approved insurance payment: ₹2,00,000</p>
+<p>Ramesh's payment: ₹0</p>
+
+<p class="kannada">
+ಆರೋಗ್ಯ ವಿಮೆ ಇಲ್ಲದಿದ್ದರೆ ರಮೇಶ್
+ತನ್ನ ಉಳಿತಾಯದಿಂದ ₹2 ಲಕ್ಷ ಪಾವತಿಸಬೇಕಾಗುತ್ತದೆ.
+ಅರ್ಹ ಸಂಪೂರ್ಣ ವೆಚ್ಚ ವಿಮೆಯಿಂದ ಅನುಮೋದನೆಯಾದರೆ,
+ಅವನ ಉಳಿತಾಯವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಬಹುದು.
+</p>
+
+</div>
+
+<p class="health-disclaimer">
+Illustrative example only. Actual claim payment
+depends on policy coverage, exclusions, waiting
+periods, limits and insurer approval.
+</p>
+
+</section>
+
+
+<!-- CASHLESS AND REIMBURSEMENT -->
+
+<section class="health-section">
+
+<h2>Cashless vs Reimbursement</h2>
+
+<div class="health-grid">
+
+<div class="health-card">
+<h3>Cashless Treatment</h3>
+<p>
+The insurer settles approved eligible
+expenses directly with the network hospital.
+</p>
+<p class="kannada">
+ವಿಮಾ ಕಂಪನಿಯು ಅನುಮೋದಿತ ಅರ್ಹ ವೆಚ್ಚಗಳನ್ನು
+ನೆಟ್‌ವರ್ಕ್ ಆಸ್ಪತ್ರೆಯೊಂದಿಗೆ ನೇರವಾಗಿ
+ಪಾವತಿಸುತ್ತದೆ.
+</p>
+</div>
+
+<div class="health-card">
+<h3>Reimbursement</h3>
+<p>
+Pay the hospital first and submit
+the necessary documents to claim
+eligible expenses.
+</p>
+<p class="kannada">
+ಮೊದಲು ಆಸ್ಪತ್ರೆಯ ಬಿಲ್ ಪಾವತಿಸಿ,
+ನಂತರ ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಿ
+ಅರ್ಹ ವೆಚ್ಚವನ್ನು ಕ್ಲೈಮ್ ಮಾಡಬಹುದು.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="health-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="health-faq">
+
+<details>
+<summary>Can I buy health insurance for my family?</summary>
+<p>
+Yes. You can consider a family floater
+policy for eligible family members.
+</p>
+<p class="kannada">
+ಹೌದು. ಕುಟುಂಬದ ಸದಸ್ಯರಿಗಾಗಿ
+ಫ್ಯಾಮಿಲಿ ಫ್ಲೋಟರ್ ಪಾಲಿಸಿಯನ್ನು
+ಪರಿಗಣಿಸಬಹುದು.
+</p>
+</details>
+
+<details>
+<summary>Can I buy insurance if I already have a disease?</summary>
+<p>
+Yes. You can apply, subject to medical
+disclosures and insurer underwriting.
+</p>
+<p class="kannada">
+ಹೌದು. ನಿಮ್ಮ ಆರೋಗ್ಯದ ವಿವರಗಳನ್ನು
+ಸರಿಯಾಗಿ ತಿಳಿಸಿ ವಿಮೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.
+</p>
+</details>
+
+<details>
+<summary>Can I claim more than once?</summary>
+<p>
+Yes, subject to your available sum insured
+and policy conditions.
+</p>
+<p class="kannada">
+ಹೌದು. ವಿಮಾ ಮೊತ್ತದ ಲಭ್ಯತೆ ಮತ್ತು
+ಪಾಲಿಸಿಯ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ.
+</p>
+</details>
+
+<details>
+<summary>What is a waiting period?</summary>
+<p>
+It is the specified time before certain
+conditions become eligible for coverage.
+</p>
+<p class="kannada">
+ಕೆಲವು ಕಾಯಿಲೆಗಳಿಗೆ ವಿಮಾ ರಕ್ಷಣೆ
+ಆರಂಭವಾಗುವ ಮೊದಲು ಕಾಯಬೇಕಾದ ಅವಧಿ.
+</p>
+</details>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="health-contact"
+id="health-enquiry">
+
+<h2>Protect Your Health. Protect Your Family.</h2>
+
+<p>
+Need help understanding health insurance?
+Contact VLN Insurance.
+</p>
+
+<p class="kannada">
+ಆರೋಗ್ಯ ವಿಮೆಯ ಬಗ್ಗೆ ಹೆಚ್ಚಿನ ಮಾಹಿತಿ
+ಬೇಕೇ? VLN Insurance ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.
+</p>
+
+<p>
+<a href="tel:9900936945">
+Call: 9900936945
+</a>
+</p>
+
+<p>
+<a href="mailto:vlninsurance04@gmail.com">
+Email VLN Insurance
+</a>
+</p>
+
+<a href="index.html#contact"
+class="health-btn">
+Send An Enquiry →
+</a>
+
+</section>
+
+
+<!-- DISCLAIMER -->
+
+<p class="health-disclaimer">
+Disclaimer: This information is for general
+educational purposes only. Coverage, exclusions,
+waiting periods and claim payments are subject
+to the actual insurance policy terms and conditions.
+</p>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 VLN Insurance. All Rights Reserved.</p>
+<a href="index.html">Back to Home</a>
+</footer>
+
+</body>
+</html>
